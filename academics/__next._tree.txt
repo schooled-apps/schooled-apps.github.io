@@ -2,4 +2,4 @@
 :HL["https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"academics","h":64,"c":"$Q2"}]]
-0:{"b":"V4HiA4TSEMoVTLJgY1RGl","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"tQ7OEvjnrn8j_a2tp3_VM","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
